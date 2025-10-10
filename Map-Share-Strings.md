@@ -20,3 +20,20 @@ eJy1V0uP2zYQ/isGz6zB4UuUb8kCbQMkaFC0J2MPWluxhcrSQlbSpov97x0+RPkhcZVDDXjFHc3z43A+
 </details>
 
 ---
+
+Another Bug Hunt, The Orbital Relay Tower - Eddie Dover
+
+<details>
+
+<summary>Code</summary>
+
+```
+eJx9k01v2zAMhv9KoLNi6CsSleOK3trLgJ6MHLRFaIPJduAY7YKi/32kY3mu4wQ5MCBfPX5JSp/snW2ZLEQhGGc1/n+pu0OX4n71HI6Yatm23HH2dgkfGErDy3JjBVdGcHeJux2XgjPGy0/2l22pys5si5Uv3mfcJINaLna83CDHTTig5hx3k4PakWMnfij6K861n5zxEw4MHMxxae+C6NgF1AvnJD90hi77zv6DfoTz6rHu2lD/jvMuQc27zEyJTKkGexqhVvXxhjs9gkiXM9mc1OROXEDOLoGo+h3k7AIoL5BAsOjIXTmCJUeOQIAbRHkfIYNejsfYrp7Cfh/bEQrDNu3oLmdgMq9+nVjQCKUII/QhvMaBeRpnNyD0CM0ZGKH4AE4VvQB26kK9D6mp47oK7Z/Yrj2+lZjie+gaNEqXAs/hKcbQy4Je0ntLQ1/0KS/uyuVMrs1duUF5F9vqUIeEdoQp8O4bnA/+lFFceV94b80GnANQ2jiiPTRVdVr9jCmcb4HtxAeNXd+37WZylW3TLNN8lin8imktaZaDlaap+mkWFq+ycKAsbITnyrlCA2iHaWW8UrSdr38tODzr
+```
+
+</details>
+
+<details>
+<summary>Screenshot</summary>
+<img width="1138" height="771" alt="image" src="https://github.com/user-attachments/assets/4e927c88-a1fc-4d16-8cb5-a15d8b76922c" />
+</details>
