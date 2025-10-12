@@ -37,3 +37,23 @@ eJyFlU1v2zAMhv9K4bNqSKTEjxw37LbTsJ2CHLzWWIs5yZAW7Yqh/32kYzuZnXYtUjUU30evPij9qZ6q
 <summary>Screenshot</summary>
 <img alt="image" src="https://github.com/user-attachments/assets/4f26fb2c-c0a1-41df-b049-d09089abdba1" />
 </details>
+
+---
+
+Another Bug Hunt, The Lab - Eddie Dover
+
+<details>
+<summary>Code</summary>
+
+```
+eJylVstunDAU/ZWR1xby6/ox26pSK3VRpdmhLEjGTUYiQ0VI2iqaf++9BpMMMGSkRmEM14fj4/syr+yFbZksRCEYZwe8v36Im2/VLT61bFuWGri2gmsvuLT9xT7X8aXqmnZz3Wy+VIf7qmVc8rJkcZjAR63xckUQwQXhFd5rjyDGuLi5Qe541+GbdWS8xOdSWw5IrQQu4fuRfWr/Ni/Vc90l9qWXHHcDWJr8Uh2rw+aqaR4HTbuG9HjLJfgihOCNUkFaA+fklMbhjx/U0KgDIEgKgpev7A/bkpX9ZVtEHPmJBbFHxN4kfZ4HO9GXXJuEdbF93B+qGsV5rnThrTbKgAWlrIMVXxmTfAVIB0SrkPb6+fG2ju3TwF1Xu11sE7MMGFshwTnhNeAKOlPzN5wJnntVBJRopLdGhwDmrH8C/lhc1eFFo7Vi4h+ykjcQMfgnWxCb/MNLEAONpbwSqzz0Vs+TgBMi2nIm6JlgxnTy3oQK3qhUpoJEFWCNCt5RIfI9FcUJgGO+YYpiGYDS6AuMgQwYa41KCyGFEd4BlkYIBkPYbK5idUd19aOr9kMsZ/FHwwMVpiH3ASoxSalJN7hqvh1s4k29IL4kF4YNEIxVXVfdPcRdqpntK2tx/LrDTMYdxd19xJ7Q7u8fOuoIsa66/Uv83jztu32D7UIUcBx9YEbWmUmsLeTHhW6brqPKXV7JSaP82+/xSCnc17fs8zk/BJEKRaOLHJUIXqlTmCVvuEEkoc6LtBd5Q2Vv0HIfk7qRtI4/VzjPbrTfJ1Alib4l0Gjs0j5pJuXoWjCwuWRJXfPrjCKBLjv5z7vOS5hUBifx4IfnuiaxFsVSW9ToGWw4NC6IDbmfrvrPX+K/UV1Ql3C6iwLtPgyKp/qk9q9CQS0V+68Ejd2dQ3BzKzWMJXuPNgqt1ijsPXjCOG0yfDaBCaCW8csTCa8dFN47HazSIJyEAT6zc+vdMnrJPqAFWrHtOhu0FkKP6ImdW2yii+gle0LD2N7Gj4VN12zen4Yi97x8ZM8cfEnNr6SXNEEr6fEodtZZ9GtON4pP3wKmPh+rRfX5OPVbnvdumJ/sPc/nQ+e/C1pBn873bdVFKkMxeaJ0s+lsHFppf6OWSnfs+qkHntMFcIEu6SBYsPhNhB+hIOdnDX2CXLL11YPFT/6Os951erLgEfwbj2Acnh6Hsabx+A8PH/s4
+```
+
+</details>
+
+<details>
+<summary>Screenshot</summary>
+<img alt="image" src="https://github.com/user-attachments/assets/f02f9309-dd53-46d1-ae55-b5cbf7bf1d16" />
+</details>
+
+---
