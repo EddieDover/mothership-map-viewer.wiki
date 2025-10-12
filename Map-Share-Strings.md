@@ -53,7 +53,7 @@ eJylV8lu4zgQ/RWDZ0LgVlx8bQwwA8xh0JObkYMSqxMDijVQlHQ3Av/7VFGkEmtroRNEolQsvSo+kvXo
 
 <details>
 <summary>Screenshot</summary>
-<img alt="image" src="https://github.com/user-attachments/assets/f02f9309-dd53-46d1-ae55-b5cbf7bf1d16" />
+<img alt="image" src="https://github.com/user-attachments/assets/cde990fe-bd5c-4d1b-bc2c-a14c2f2d1157" />
 </details>
 
 ---
