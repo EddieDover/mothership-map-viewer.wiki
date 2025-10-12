@@ -35,5 +35,5 @@ eJyFlU1v2zAMhv9K4bNqSKTEjxw37LbTsJ2CHLzWWIs5yZAW7Yqh/32kYzuZnXYtUjUU30evPij9qZ6q
 
 <details>
 <summary>Screenshot</summary>
-<img width="1200" height="989" alt="image" src="https://github.com/user-attachments/assets/4f26fb2c-c0a1-41df-b049-d09089abdba1" />
+<img height="989" alt="image" src="https://github.com/user-attachments/assets/4f26fb2c-c0a1-41df-b049-d09089abdba1" />
 </details>
