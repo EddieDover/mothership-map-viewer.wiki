@@ -16,7 +16,7 @@ eJy1V1uvozYQ/iuRn93I4xsmb+2Ruq3Uqquqb9F54CQ0QSVhRdjdbo/Of++MbZyEAIc+NBLBDHP9PBfz
 </details>
 <details>
 <summary>Screenshot</summary>
-<img width="1420" height="1281" alt="image" src="https://github.com/user-attachments/assets/8c7430dc-e3c7-4944-a4c6-2b5fadeeb3a7" />
+<img alt="image" src="https://github.com/user-attachments/assets/8c7430dc-e3c7-4944-a4c6-2b5fadeeb3a7" />
 </details>
 
 ---
