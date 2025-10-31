@@ -70,7 +70,7 @@ eJytWNtu20YQ/RWCz6ywl9nZXb0EaYI2BYIiSPNm+EG2WFuIKgYU4zYI/O89w5tl3sIgsWFrOaTmcmb2
 
 <details>
 <summary>Screenshot</summary>
-<img width="1640" height="920" alt="Hodder_Forest_Reserve_Habitat" src="https://github.com/user-attachments/assets/022eb6db-57de-4b67-a3f9-caae3da47aef" />
+<img alt="Hodder_Forest_Reserve_Habitat" src="https://github.com/user-attachments/assets/022eb6db-57de-4b67-a3f9-caae3da47aef" />
 
 </details>
 
