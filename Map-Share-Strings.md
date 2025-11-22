@@ -58,7 +58,7 @@ eJylV0tv4zgM/iuBzoKhF/XIdbHALrCHxUyBORg5uI23DdaNF67bmaLIfx9SttzGrzG2QRzZFP2Roih+
 
 ---
 
-Hodder Forest Reserver Habitat - Hull Breach Vol 1
+Hodder Forest Reserver Habitat (Hull Breach Vol 1) - Eddie Dover
 
 <details>
 <summary>Code</summary>
@@ -77,7 +77,7 @@ eJy1WNuO2zYQ/RVDz4LAy/DmtzZBmwJBEaSPizx41+quEccKvEraINh/7xlSkm2JUoUGRbCxPaKGw3Pm
 
 ---
 
-MMS Reprieve VI - Medical Ship
+MMS Reprieve VI (Medical Ship) - Eddie Dover
 
 <details>
 <summary>Code</summary>
